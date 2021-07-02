@@ -1,6 +1,6 @@
 # New Wrestlers  
 * Brock Lesnar
-* Stone Cole Steve Austin
+* Stone Cold Steve Austin
 * Goldberg
 * Scott Steiner
 * Lita
